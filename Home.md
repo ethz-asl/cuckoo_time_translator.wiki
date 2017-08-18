@@ -3,8 +3,8 @@
 ## Example plot
 !["Point Grey Chameleon3 timing"](images/chameleon10kHz-with-legend.png "Point Grey Chameleon3 timing")
 
-This example shows the receive time (red) and translated hardware time (green) of a Point Grey Chameleon3 camera connected through USB3 (through one hub). 
-Ground truth (blue) is taken from the cameras strobe signal.
+This example shows the receive time (red) and translated hardware time (green) offsets of a Point Grey Chameleon3 camera connected through USB3 (through one hub).
+Ground truth (blue) is taken from the camera's strobe signal.
 
 ## References:
 TODO
