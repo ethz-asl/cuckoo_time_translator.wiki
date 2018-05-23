@@ -16,3 +16,4 @@ TODO
 * https://github.com/ethz-asl/LMS1xx/tree/feature/useCuckooTimeTranslator
   * This changes the start time assignment (was necessary for our LMS151 devices): https://github.com/ethz-asl/LMS1xx/tree/feature/useStartTimestampFromPreviousPackage
 * https://github.com/ethz-asl/urg_node/tree/feature/useHardwareTime
+* [Leica Total Station Interface (Python)](https://github.com/ethz-asl/leica_totalstation_interface/pull/18/files)
